@@ -1,4 +1,4 @@
-# Arthur Schi • Sites e programas
+# Agil Solutions • Sites e programas
 
 Criamos sites, desenvolvemos programas sob medida e oferecemos automações para simplificar sua rotina. Neste site, apresentamos nossos serviços e três exemplos interativos com dados fictícios. Todos os cálculos são feitos no navegador.
 
