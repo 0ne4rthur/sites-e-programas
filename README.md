@@ -1,6 +1,6 @@
 # Arthur Schi • Sites e programas
 
-Site pessoal em português para apresentar serviços de desenvolvimento de sites, programas sob medida e automações. O cardápio digital, a calculadora de impressão e o resumo de pedidos usam dados fictícios. Todos os cálculos são feitos no navegador.
+Criamos sites, desenvolvemos programas sob medida e oferecemos automações para simplificar sua rotina. Neste site, apresentamos nossos serviços e três exemplos interativos com dados fictícios. Todos os cálculos são feitos no navegador.
 
 ## Como atualizar os contatos
 

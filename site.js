@@ -107,7 +107,7 @@ function quote() {
   const cents = pages.valueAsNumber * Number(printType.value);
   one("#orcamento").value = pages.validity.valid
     ? "Total de " + price.format(cents / 100)
-    : "Informem um número inteiro de 1 a 10.000 páginas.";
+    : "Informe um número inteiro de 1 a 10.000 páginas.";
 }
 pages.addEventListener("input", quote);
 printType.addEventListener("change", quote);
