@@ -8,6 +8,10 @@ const menu = one("#menu");
 const links = all("nav a");
 const mobile = matchMedia("(max-width: 53rem)");
 
+// Exibe o mesmo endereço do link para facilitar a cópia.
+const emailLink = one('.channels a[href^="mailto:"]');
+if (emailLink) one(".email-address").textContent = emailLink.pathname;
+
 function setMenu(open) {
   toggle.setAttribute("aria-expanded", String(open));
   toggle.setAttribute("aria-label", open ? "Fechar menu" : "Abrir menu");
@@ -103,7 +107,7 @@ function quote() {
   const cents = pages.valueAsNumber * Number(printType.value);
   one("#orcamento").value = pages.validity.valid
     ? "Total de " + price.format(cents / 100)
-    : "Informe um número inteiro de 1 a 10.000 páginas.";
+    : "Informem um número inteiro de 1 a 10.000 páginas.";
 }
 pages.addEventListener("input", quote);
 printType.addEventListener("change", quote);

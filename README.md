@@ -1,11 +1,11 @@
-# Arthur Silva • Sites e programas
+# Arthur Schi • Sites e programas
 
 Site pessoal em português para apresentar serviços de desenvolvimento de sites, programas sob medida e automações. O cardápio digital, a calculadora de impressão e o resumo de pedidos usam dados fictícios. Todos os cálculos são feitos no navegador.
 
-## Como incluir seus contatos
+## Como atualizar os contatos
 
 1. Abra o [index.html](index.html) e procure por `CONTATO: PREENCHA AQUI`.
-2. Para o e-mail, acrescente o endereço depois de `mailto:` dentro das aspas do atributo `href`. Exemplo `href="mailto:contato@example.com"`.
+2. Para alterar o e-mail, substitua o endereço depois de `mailto:` dentro das aspas do atributo `href`. Exemplo `href="mailto:contato@example.com"`.
 3. Para o WhatsApp, acrescente o número depois de `https://wa.me/`. Use apenas dígitos, com código do país e DDD.
 4. Salve as alterações. No GitHub, use **Commit changes**. Confira os botões no fim da página.
 
