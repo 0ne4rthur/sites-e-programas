@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 536" fill="none" stroke="#142921" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round">
+  <title>Computador retrô sorridente com teclado, planta e símbolos de programação</title>
+  <defs>
+    <pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(24)">
+      <circle cx="2" cy="2" r="1" fill="#14392c" stroke="none" opacity=".46"/>
+    </pattern>
+    <pattern id="scan" width="8" height="5" patternUnits="userSpaceOnUse">
+      <path d="M0 1H8" stroke="#99e8b6" stroke-width="1" opacity=".075"/>
+    </pattern>
+    <path id="spark" d="M0-26Q3-4 21 0 3 3 0 26-3 4-21 0-3-4 0-26Z" fill="#ffc957"/>
+    <path id="face" d="M187 166Q190 145 213 142Q304 129 380 133Q407 134 411 158Q419 215 411 281Q408 307 380 308Q291 310 210 298Q190 295 187 273Q180 215 187 166Z"/>
+    <style>
+      @media (prefers-reduced-motion:no-preference) {
+        #eyes{transform-origin:294px 218px;animation:blink 4s ease 1s 1}
+        @keyframes blink{0%,36%,42%,100%{transform:scaleY(1)}39%{transform:scaleY(.09)}}
+      }
+    </style>
+  </defs>
+  <!-- Fundo e sombras -->
+  <path fill="#dcefe0" stroke="none" d="M68 332C44 275 72 202 148 154C192 127 207 53 327 46C460 38 470 120 551 162C618 197 637 308 588 376C537 449 434 472 282 456C162 443 99 404 68 332Z"/>
+  <path d="M488 126C531 89 586 104 580 159C577 187 542 186 545 163C550 131 630 158 606 223" stroke-width="2.6" stroke-dasharray="7 9"/>
+  <g stroke="none">
+    <path d="M51 406Q110 375 315 376C509 377 619 394 618 419C617 449 463 454 359 454C172 454 14 435 51 406Z" fill="#b9d9c2"/>
+    <path d="M82 401Q123 381 351 386Q596 392 598 417Q590 438 346 442Q96 440 82 401" fill="url(#dots)"/>
+    <ellipse cx="465" cy="472" rx="85" ry="10" fill="#bfdcc5"/>
+  </g>
+  <path d="M45 422H612M627 422h9M23 422h8" stroke-width="3"/>
+  <!-- Fios -->
+  <path d="M240 389C214 402 76 361 57 397C29 449 146 423 146 450M488 379C503 420 646 432 595 465C575 477 533 452 505 462" stroke-width="6"/>
+  <!-- Computador -->
+  <path fill="#192e25" d="M170 366L501 359L502 396Q502 405 490 408L417 431Q410 434 396 433L174 406Q163 405 163 395Z"/>
+  <path fill="#639676" d="M414 401L498 378V394Q498 399 490 402L414 425Z" stroke-width="3"/>
+  <path fill="#8fc9a4" d="M396 89Q411 87 426 92L496 118Q519 126 519 151L514 361Q514 383 493 391L425 414Q409 420 394 417L367 337Z"/>
+  <path fill="url(#dots)" stroke="none" d="M393 107L455 134L447 351Q450 382 513 352Q518 382 490 391L417 416L395 412Z"/>
+  <path fill="#f9efcd" d="M148 144Q149 112 179 109L392 89Q434 85 434 125V380Q434 424 394 418L174 393Q146 390 146 358Z"/>
+  <path fill="#fffbed" stroke="none" d="M152 169L153 142Q154 116 181 114L393 94Q421 91 427 115Q415 103 391 105L190 123Q163 126 162 151L160 352Q160 372 173 385Q151 380 151 356Z"/>
+  <path d="M441 111L494 131Q506 136 506 154" stroke="#c7eed0" stroke-width="5"/>
+  <path d="M451 155L450 216M464 160L463 217M477 164L476 218M490 169L489 218M502 172L501 218" stroke-width="6.5"/>
+  <path d="M450 349L495 339M450 361L495 350M450 373L495 361" stroke-width="4"/>
+  <path d="M184 135Q298 114 388 119Q419 119 424 152Q434 225 423 289Q418 322 385 324Q289 325 202 312Q175 308 172 277Q164 217 174 160Q176 143 184 135Z" fill="#a3ba99" stroke-width="3.7"/>
+  <path d="M180 293Q185 305 206 308Q289 321 383 319Q415 318 419 284L411 229L345 218Z" fill="#fffbe9" stroke="none"/>
+  <use href="#face" fill="#163d2f"/>
+  <use href="#face" fill="url(#scan)"/>
+  <path d="M191 272Q183 218 191 164Q193 150 213 146Q288 135 373 136Q395 136 401 148Q309 144 224 159Q205 162 203 183Q196 233 202 287Q193 283 191 272Z" stroke="none" fill="#112b23"/>
+  <path d="M211 195Q211 178 217 174Q221 170 241 167M257 165L267 164" stroke="#5c9178" stroke-width="5.5"/>
+  <g stroke="none" fill="#a6f4bc" id="eyes">
+    <rect x="248" y="190" width="19" height="44" rx="9.5"/>
+    <rect x="328" y="187" width="20" height="47" rx="10"/>
+  </g>
+  <path d="M269 252Q297 283 327 251" stroke="#a6f4bc" stroke-width="9"/>
+  <path d="M227 241L221 250M238 242L232 251M361 241L355 250M372 240L366 249" stroke="#83c998" stroke-width="4"/>
+  <path fill="#d0d9ae" stroke-width="3" d="M295 345L399 352Q406 352 406 359V367Q406 374 398 373L295 364Q290 364 290 358V350Q290 345 295 345Z"/>
+  <path d="M301 354L395 362" stroke-width="6"/>
+  <path d="M377 387L393 389" stroke-width="5"/>
+  <path fill="#55c67f" d="M175 334Q175 329 180 329L200 331Q205 332 205 337V356Q205 361 200 361L180 359Q175 359 175 353Z" stroke-width="3.5"/>
+  <path d="M190 337V344M184 342A7 7 0 1 0 196 342" stroke-width="2.5"/>
+  <path d="M163 374L411 403" opacity=".45" stroke-width="2"/>
+  <!-- Planta -->
+  <path d="M539 342C533 311 483 303 475 253C524 252 549 292 546 336" fill="#58b882"/>
+  <path d="M541 330Q511 271 557 216Q587 259 549 331Z" fill="#9ad590"/>
+  <path d="M546 348C547 291 604 273 632 274C627 313 594 340 546 348Z" fill="#1c8156"/>
+  <path d="M543 344Q550 345 597 299M545 341Q543 287 554 247M538 340Q533 311 497 276" stroke-width="3.5"/>
+  <path d="M492 349L501 404Q502 416 515 418Q546 423 568 418Q578 417 580 406L590 350Z" fill="#ffcc64"/>
+  <path d="M553 418Q572 405 568 360L588 358L577 407Q576 417 553 418Z" fill="url(#dots)" stroke="none"/>
+  <rect x="483" y="331" width="115" height="27" rx="9" fill="#ffdc81"/>
+  <path d="M495 340H527M505 369L509 393" stroke="#fff2b8" stroke-width="4.4"/>
+  <!-- Teclado e mouse -->
+  <path stroke="none" fill="#b9d9c2" d="M78 462L140 427L407 467L381 502Q367 514 346 511L85 477Q65 473 78 462Z"/>
+  <path fill="#73ac89" d="M82 447L118 425L393 446L395 461Q396 469 389 475L365 497Q360 502 349 501L89 466Q81 465 81 458Z"/>
+  <path fill="#fff3cf" d="M84 442L129 410Q135 406 143 407L386 435Q401 437 391 448L358 480Q352 486 341 484L89 453Q75 451 84 442Z"/>
+  <g transform="matrix(1 .12 -.91 .69 140 411)" stroke-width="2.6">
+    <rect x="0" y="0" width="16" height="9" rx="1.8" fill="#ffc450"/><rect x="20" y="0" width="15" height="9" rx="1.8" fill="#fffbed"/><rect x="39" y="0" width="15" height="9" rx="1.8" fill="#fffbed"/><rect x="58" y="0" width="15" height="9" rx="1.8" fill="#fffbed"/><rect x="77" y="0" width="15" height="9" rx="1.8" fill="#fffbed"/><rect x="96" y="0" width="15" height="9" rx="1.8" fill="#fffbed"/><rect x="115" y="0" width="15" height="9" rx="1.8" fill="#fffbed"/><rect x="134" y="0" width="15" height="9" rx="1.8" fill="#fffbed"/><rect x="153" y="0" width="15" height="9" rx="1.8" fill="#fffbed"/><rect x="172" y="0" width="15" height="9" rx="1.8" fill="#fffbed"/><rect x="191" y="0" width="15" height="9" rx="1.8" fill="#fffbed"/><rect x="210" y="0" width="15" height="9" rx="1.8" fill="#fffbed"/><rect x="229" y="0" width="23" height="9" rx="1.8" fill="#fffbed"/>
+    <rect x="0" y="13" width="25" height="9" rx="1.8" fill="#fffbed"/><rect x="29" y="13" width="15" height="9" rx="1.8" fill="#fffbed"/><rect x="48" y="13" width="15" height="9" rx="1.8" fill="#fffbed"/><rect x="67" y="13" width="15" height="9" rx="1.8" fill="#fffbed"/><rect x="86" y="13" width="15" height="9" rx="1.8" fill="#fffbed"/><rect x="105" y="13" width="15" height="9" rx="1.8" fill="#fffbed"/><rect x="124" y="13" width="15" height="9" rx="1.8" fill="#fffbed"/><rect x="143" y="13" width="15" height="9" rx="1.8" fill="#fffbed"/><rect x="162" y="13" width="15" height="9" rx="1.8" fill="#fffbed"/><rect x="181" y="13" width="15" height="9" rx="1.8" fill="#fffbed"/><rect x="200" y="13" width="15" height="9" rx="1.8" fill="#fffbed"/><rect x="219" y="13" width="33" height="9" rx="1.8" fill="#fffbed"/>
+    <rect x="0" y="26" width="32" height="9" rx="1.8" fill="#fffbed"/><rect x="36" y="26" width="15" height="9" rx="1.8" fill="#fffbed"/><rect x="55" y="26" width="15" height="9" rx="1.8" fill="#fffbed"/><rect x="74" y="26" width="15" height="9" rx="1.8" fill="#fffbed"/><rect x="93" y="26" width="15" height="9" rx="1.8" fill="#fffbed"/><rect x="112" y="26" width="15" height="9" rx="1.8" fill="#fffbed"/><rect x="131" y="26" width="15" height="9" rx="1.8" fill="#fffbed"/><rect x="150" y="26" width="15" height="9" rx="1.8" fill="#fffbed"/><rect x="169" y="26" width="15" height="9" rx="1.8" fill="#fffbed"/><rect x="188" y="26" width="15" height="9" rx="1.8" fill="#fffbed"/><rect x="207" y="26" width="45" height="9" rx="1.8" fill="#87ce9f"/>
+    <path d="M0 39H22V48H0ZM27 39H49V48H27ZM54 39H185V48H54ZM190 39H214V48H190ZM219 39H251V48H219Z" fill="#fffbed"/>
+  </g>
+  <path d="M420 462C420 442 443 429 465 431L490 435Q515 439 515 458Q515 479 485 483L447 479Q419 476 420 462Z" fill="#fff1cd"/>
+  <path d="M421 458Q445 477 485 467Q505 463 510 446Q524 475 487 482L447 478Q420 475 421 458Z" fill="#85b795" stroke-width="3.2"/>
+  <path d="M465 432Q480 444 462 470M430 441L468 447" stroke-width="3.3"/>
+  <!-- Janela de código -->
+  <g transform="translate(32 124) rotate(-11)">
+    <rect x="4" y="7" width="156" height="121" rx="16" fill="#152d23"/>
+    <rect width="156" height="121" rx="15" fill="#fffdf4"/>
+    <path d="M0 30V16Q0 0 16 0H140Q156 0 156 16V30Z" fill="#81d5a4"/>
+    <path d="M16 15h1M31 15h1M46 15h1" stroke-width="7"/>
+    <path d="M51 58L31 74L51 90M105 58L125 74L105 90M87 50L68 98" stroke="#14593e" stroke-width="8.5"/>
+  </g>
+  <!-- Detalhes -->
+  <use href="#spark" transform="translate(248 53) scale(.92)"/>
+  <use href="#spark" transform="translate(81 312) scale(1.02)"/>
+  <use href="#spark" transform="translate(112 280) scale(.43)" stroke-width="6"/>
+  <use href="#spark" transform="translate(599 223) scale(.66)" stroke-width="5"/>
+  <g transform="translate(496 83) rotate(12)">
+    <rect x="-42" y="-39" width="88" height="88" rx="24" fill="#152d23"/>
+    <rect x="-44" y="-44" width="88" height="88" rx="23" fill="#ffcd59"/>
+    <path d="M-20 0L-6 15L21-16" stroke-width="10"/>
+  </g>
+  <path d="M119 78L112 55M98 87L77 71M552 46L562 30M565 60L586 53M28 287L35 296M114 356L102 364" stroke-width="4.5"/>
+  <circle cx="383" cy="44" r="5.8" fill="#85cd97" stroke-width="3.5"/>
+  <circle cx="48" cy="349" r="4" fill="#142921" stroke="none"/>
+  <circle cx="627" cy="366" r="5" fill="#ffcd59" stroke-width="3"/>
+</svg>
